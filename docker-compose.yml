@@ -1,0 +1,6 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: postgres_cool_project
+    env_file:
+      - .env
